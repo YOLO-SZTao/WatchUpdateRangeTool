@@ -1,0 +1,27 @@
+.DS_Store
+source/.DS_Store
+app/.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local browser UI temp runs
+output/web_runs/
+
+# Generated outputs
+output/*
+!output/README.md
+
+# Optional future classification outputs
+classification/*
+!classification/README.md
+
+# Local business data and unrelated workspace
+source/*.xlsx
+!source/test_samples/*.xlsx
+source/*.csv
+epub_bilingual_work/
+
+# Historical analysis archives are not part of delivery
+archive/
